@@ -1,0 +1,55 @@
+{
+  "slug": "trail-journal",
+  "title": "Trail Journal",
+  "desc": "Log hikes and watch your distance add up.",
+  "color": "#3c715e",
+  "fields": [
+    [
+      "trail",
+      "Trail",
+      "text",
+      1
+    ],
+    [
+      "date",
+      "Hike date",
+      "date",
+      1
+    ],
+    [
+      "distance",
+      "Distance (km)",
+      "number",
+      1
+    ],
+    [
+      "minutes",
+      "Duration (min)",
+      "number",
+      1
+    ],
+    [
+      "difficulty",
+      "Difficulty",
+      "select:Easy|Moderate|Hard",
+      1
+    ]
+  ],
+  "metrics": [
+    [
+      "Hikes",
+      "count",
+      ""
+    ],
+    [
+      "Distance (km)",
+      "sum",
+      "distance"
+    ],
+    [
+      "Time (hours)",
+      "hours",
+      "minutes"
+    ]
+  ]
+}
